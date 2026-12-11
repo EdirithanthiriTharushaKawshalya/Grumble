@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="112" viewBox="0 0 432 112" role="img" aria-labelledby="title">
+  <title id="title">Sidekick</title>
+  <rect x="4" y="4" width="104" height="104" rx="27" fill="#25204D"/>
+  <path fill="#B2A1FF" d="M27 36a12 12 0 0 1 12-12h29a12 12 0 0 1 12 12v15a12 12 0 0 1-12 12H50L35 73V61a12 12 0 0 1-8-10Z"/>
+  <path fill="#FAF8FF" d="M47 56a12 12 0 0 1 12-12h26a12 12 0 0 1 12 12v19a12 12 0 0 1-12 12H73l-15 10V86a12 12 0 0 1-11-11Z"/>
+  <path fill="#6050AD" d="m72 53 3.2 8.8L84 65l-8.8 3.2L72 77l-3.2-8.8L60 65l8.8-3.2Z"/>
+  <text x="133" y="79" fill="#25204D" font-family="Segoe UI, system-ui, sans-serif" font-size="65" font-weight="700" letter-spacing="-2">Sidekick</text>
+</svg>
